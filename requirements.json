@@ -1,0 +1,47 @@
+{
+  "project_name": "تطبيق للأعمال التجارية الصغيرة",
+  "project_type": "crm",
+  "color_palette": "blue-500 and gray-200",
+  "modules": [
+    "مبيعات",
+    "مشتريات",
+    "مخازن"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "sales_list",
+    "purchases_list",
+    "inventory_list",
+    "sales_add",
+    "purchases_add",
+    "inventory_add"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "sales_list",
+      "purchases_list",
+      "inventory_list",
+      "sales_add",
+      "purchases_add",
+      "inventory_add"
+    ],
+    "admin": [
+      "index",
+      "sales_list",
+      "purchases_list",
+      "inventory_list",
+      "sales_add",
+      "purchases_add",
+      "inventory_add",
+      "user_management"
+    ]
+  }
+}
